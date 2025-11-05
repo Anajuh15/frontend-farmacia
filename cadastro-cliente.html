@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Cliente</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/principal.css">
+    <link rel="stylesheet" href="css/navegacao.css">
+    <link rel="stylesheet" href="css/cad-livro.css">
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">INÍCIO</a>
+            <a href="cadastro-cliente.html">Cliente</a>
+            <a href="cadastro-itempedido.html">Item Pedido</a>
+            <a href="cadastro-pedido.html">Pedido</a>
+            <a href="produto.html">Produto</a>
+        </nav>
+    </header>
+    <h1>CADASTRO DE CLIENTE</h1>
+    <div class="container-formulario">
+        <form action="">
+            <label>
+                <br>
+                <input type="text" name="input-nome-cliente" placeholder="Insira o nome completo do cliente" required>
+            </label>
+
+            <label>
+                <br>
+                <input type="text" name="input-cpf-cliente" placeholder="Insira o cpf do cliente" required>
+            </label>
+
+            <input type="button" value="CADASTRAR CLIENTE" onclick="enviaFormulario()">
+        </form>
+    </div>
+    <img src="assets/images/cadastro cliente.png" alt="">
+    <script src="js/cliente.js"></script>
+</body>

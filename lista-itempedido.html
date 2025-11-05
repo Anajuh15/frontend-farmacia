@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Alunos</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/principal.css">
+    <link rel="stylesheet" href="css/navegacao.css">
+    <link rel="stylesheet" href="css/listagem.css">
+</head>
+<body onload="recuperarListaItemPedido()">
+    <header>
+        <nav>
+            <a href="index.html">INÍCIO</a>
+            <a href="lista-cliente.html">CLIENTE</a>
+            <a href="lista-itempedido.html">ITEM PEDIDO</a>
+            <a href="lista-pedido.html">PEDIDO</a>
+            <a href="produto.html">PRODUTO</a>
+        </nav>
+    </header>
+    <div class="painel">
+        <div class="esquerda">
+            <div>
+                <a href="cadastro-cliente.html">NOVO ITEM PEDIDO</a>
+            </div>
+        </div>
+        <div class="meio">
+            <h1>ITEM PEDIDO</h1>
+        </div>
+        <div class="direita"></div>
+    </div>
+    <div class="container-tabela">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID Venda</th>
+                    <th>IDPRODUTO</th>
+                    <th>QTDPRODUTO</th>
+                    <th>VALORUNITARIO</th>
+                    <th>AÇÕES</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <script src="js/itempedido.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Item Pedido</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/principal.css">
+    <link rel="stylesheet" href="css/navegacao.css">
+    <link rel="stylesheet" href="css/cad-livro.css">
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">INÍCIO</a>
+            <a href="cadastro-cliente.html">CIENTE</a>
+            <a href="cadastro-itempedido.html">ITEM PEDIDO</a>
+            <a href="cadastro-pedido.html">PEDIDO</a>
+            <a href="produto.html">PRODUTO</a>
+        </nav>
+    </header>
+    <h1>ITEM PEDIDO</h1>
+    <div class="container-formulario">
+        <form action="">
+            <label>
+                <br>
+                <input type="number" name="input-idVenda" placeholder="Insira id de venda" required>
+            </label>
+
+            <label>
+                <br>
+                <input type="number" name="input-idProduto" placeholder="Insira o id do Produto" required>
+            </label>
+
+            <label>
+                <br>
+                <input type="number" name="input-qtdProduto" placeholder="Insira a editora do livro" required>
+            </label>
+
+            <label>
+                <br>
+                <input type="number" name="input-precoUnit" placeholder="Insira o preco Unitario do produto" required>
+            </label>
+            </label>
+            <input type="button" value="CADASTRAR ITEM PEDIDO" onclick="enviaFormulario()">
+        </form>
+    </div>
+    <img src="assets/images/cadastro intempedido.png" alt="">
+    <script src="js/itempedido.js"></script>
+</body>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Aluno</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/principal.css">
+    <link rel="stylesheet" href="css/navegacao.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/cad-aluno.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">INÍCIO</a>
+            <a href="cadastro-cliente.html">CLIENTE</a>
+            <a href="cadastro-itempedido.html">ITEM PEDIDO</a>
+            <a href="cadastro-pedido.html">PEDIDO</a>
+            <a href="produto.html">PRODUTO</a>
+        </nav>
+    </header>
+    <h1>CADASTRO DO PEDIDO</h1>
+    <div class="container-formulario">
+        <form action="">
+            <label>
+                <br>
+                <input type="number" name="input-idVenda" placeholder="Inserir o id de Venda" required>
+            </label>
+
+            <label>
+                <br>
+                <input type="number" name="input-idCliente" placeholder="Insira o id do Cliente" required>
+            </label>
+
+            <label>
+                <br>
+                <input type="date" name="input-dataVenda" placeholder="Insira a data da Venda" required>
+            </label>
+
+          
+            <input type="button" value="CADASTRAR ALUNO" onclick="enviarFormulario()">
+            <div class="ctn-formulario"></div>
+        </form>
+    </div>
+    <img src="assets/images/Aluna.png" alt="">
+    <script src="js/pedido.js"></script>
+</body>
